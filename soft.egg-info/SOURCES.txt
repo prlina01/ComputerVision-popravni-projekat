@@ -1,0 +1,7 @@
+pyproject.toml
+soft.egg-info/PKG-INFO
+soft.egg-info/SOURCES.txt
+soft.egg-info/dependency_links.txt
+soft.egg-info/entry_points.txt
+soft.egg-info/requires.txt
+soft.egg-info/top_level.txt
